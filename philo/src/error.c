@@ -6,7 +6,7 @@
 /*   By: masantos <masantos@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/28 19:33:27 by masantos          #+#    #+#             */
-/*   Updated: 2026/05/02 19:18:18 by masantos         ###   ########.fr       */
+/*   Updated: 2026/05/07 17:45:20 by masantos         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@
 void	u_error(char *str, t_data *data)
 {
 	printf(RED"Philosophers: Error: %s\n"RST, str);
-	if(data)
+	if (data)
 		cleanup(data);
-	exit(1);
+	exit (1);
 }
